@@ -4,15 +4,12 @@ var map = new ol.Map({
     renderer: 'canvas',
     layers: layersList,
     view: new ol.View({
-        extent: [39198.035318, 151834.316367, 512139.035318, 402072.761720], maxZoom: 28, minZoom: 1, projection: new ol.proj.Projection({
-            code: 'EPSG:3795',
-            //extent: [136500.000000, 193040.000000, 600420.000000, 366324.000000],
-            units: 'm'})
+        extent: [-9557954.807296, 2240135.281008, -8120896.021528, 2876852.843909], maxZoom: 28, minZoom: 1
     })
 });
 
 //initial view - epsg:3857 coordinates if not "Match project CRS"
-map.getView().fit([39198.035318, 151834.316367, 512139.035318, 402072.761720], map.getSize());
+map.getView().fit([-9557954.807296, 2240135.281008, -8120896.021528, 2876852.843909], map.getSize());
 
 //full zooms only
 map.getView().setProperties({constrainResolution: true});
